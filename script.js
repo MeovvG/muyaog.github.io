@@ -70,6 +70,7 @@ if(new URLSearchParams(location.search).get('place')==='seattle'){
     ['B0003718(3).jpg','Mount Rainier rising beneath drifting summer clouds',1535,2048],
     ['B0002747.jpg','A crow beside a puddle reflecting the sky',2048,1365],
     ['B0003589.webp','White cherry blossoms against a clear blue Seattle sky',2048,1535],
+    ['B0004024-2.webp','The Space Needle at blue hour, framed by warm streetlights on Battery Street',1534,2048],
     ['B0003703(1).jpg','Mount Rainier beneath dark dramatic clouds',2048,1535],
     ['B0002731.jpg','A brick alley and concrete overpass in Seattle',1535,2048],
     ['B0003714(1).jpg','Hikers crossing snow toward a bright mountain range',2048,1536],
